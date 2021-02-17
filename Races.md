@@ -26,13 +26,15 @@
     * Miner
     * Archer
     * Summoner
-### Demi-Humans
 ### Beastmen
 ### Gods
 ### Dragons
 ### Elves
  * Sub-races
+    * Nature elves
     * Dark elves
+    * Light elves
+    * Hell elves
 ### Dwarfs
 ### Demons
-### Monster
+    * Succubus
