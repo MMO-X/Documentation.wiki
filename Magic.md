@@ -1,4 +1,6 @@
 ### Categories:
+ * Baseic-Magic:
+    * Healing
  * Fire:
     * Fire Domain
          * Description: A domain of fire that gives fire damage to all enemies that don't have a high compatibility with fire magic or have equipment that protects against fire magic.
