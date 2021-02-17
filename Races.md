@@ -1,4 +1,4 @@
-### Human
+### Humans
  * Description:
     * Humans are weak towards the other races, but they have balanced attributes and can use the abilities of other races (weakened because balanced attributes).
  * Abilities:
