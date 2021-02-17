@@ -34,7 +34,6 @@
     * Nature elves
     * Dark elves
     * Light elves
-    * Hell elves
 ### Dwarfs
 ### Demons
     * Succubus
