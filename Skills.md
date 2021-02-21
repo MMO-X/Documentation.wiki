@@ -15,3 +15,7 @@ Some skills can only be improved if you belong to a specific race.
    > You can level-up this skill while mining.
    * On Level-Up
       * Increase defense
+ * Mining
+   > You can level-up this skill while falling trees.
+   * On Level-Up
+      * Increase strength
