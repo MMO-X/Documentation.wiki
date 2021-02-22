@@ -21,6 +21,7 @@
     * Archer
     * Magician
     * Healer
+      * Heal-Bomb
     * Priest
     * Farmer
     * Blacksmith
