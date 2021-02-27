@@ -37,5 +37,6 @@
     * Dark elves
     * Light elves
 ### Dwarfs
+### Vampire
 ### Demons
     * Succubus
