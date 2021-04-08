@@ -30,12 +30,4 @@
    * Basic-damage: 7
    * Head-shot: 100
 
-### Elf:
- * Description: `This class is good for long-distance fights`
- * Effects:
-    * Speed: 1
- * Attacks:
-   * Basic-damage: 7
-   * Head-shot: 100
-
 
