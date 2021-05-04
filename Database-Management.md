@@ -1,5 +1,5 @@
 ### playerData
- - slot-<int>:
+ - slot-[int]:
    - uuid:
      - type: `varchar(32)`
      - primary: `true`
@@ -15,7 +15,7 @@
      - type: `varchar`
 
 ### inventories
- - slot-<int>:
+ - slot-[int]:
    - uuid:
      - type: `varchar(32)`
      - primary: `true`
