@@ -13,6 +13,3 @@
      - type: `varchar(32)`
    - online:
      - type: `varchar`
-   - onlineTime:
-     - type: `INTEGER`
-     - default: 0
