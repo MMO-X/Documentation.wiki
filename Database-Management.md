@@ -13,3 +13,11 @@
      - type: `varchar(32)`
    - online:
      - type: `varchar`
+
+### inventories
+ - slot-<int>:
+   - uuid:
+     - type: `varchar(32)`
+     - primary: `true`
+   - nbt:
+     - type: `blob`
